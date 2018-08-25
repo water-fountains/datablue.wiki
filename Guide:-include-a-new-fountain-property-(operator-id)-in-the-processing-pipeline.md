@@ -1,7 +1,9 @@
 This guide assumes that the fountain property in question is already available in Wikidata. In this guide, we will be using the fountain operator ID property as an example.
 
-## How the data is stored in Wikidata
+## How the data is stored in Wikidata and Open Street Map
 The operator ID information we are interested in is stored as a `catalog code` statement (`P528`) in Wikidata. It is distinguished from other catalog codes by a `catalog` qualifier (`P9720`) that links the catalog code to a catalog with the IDs used by the fountain operator.
+
+In Open Street Map, the information is stored in the `ref` key (at least in the case of Zurich's fountains).
 
 ### Example: operator ID
 This statement can be seen for [example] (https://www.wikidata.org/wiki/Q27229889) under the statement `catalog code` for the catalog `fountainsWVZ` (`Q53629101`), which is a catalog of water fountains operated by Wasserversorgung Zürich (WVZ, `Q27229237`) and published online at [https://data.stadt-zuerich.ch/dataset/brunnen](https://data.stadt-zuerich.ch/dataset/brunnen).
