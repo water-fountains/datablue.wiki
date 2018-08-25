@@ -53,6 +53,14 @@ In [fountains.sources.osm.js](https://github.com/water-fountains/datablue/blob/d
 - `property`: the name of the property as used in datablue and proximap, again "id_operator"
 - `rank`: the priority that should be given to this datasource (Open Street Map) for this property if there is conflicting information coming from Wikidata (2 in this case - we assume Wikidata is more reliable)
 
+```
+{
+   "key": "ref",
+   "property": "id_operator",
+   "rank": 2
+}
+```
+
 ## Conclusion
 
 With these changes, the operator ID will now be available to proximap via the datablue API endpoints.
