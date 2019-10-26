@@ -12,7 +12,7 @@
 ## Solution
 TrueCrypt as a virtual disk drive appears to cause problems
 
-#eslint
+# eslint
 
 ## Symptoms
 > datablue $ npm install
